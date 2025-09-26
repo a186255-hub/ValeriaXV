@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invitación XV</title>
+  <!-- Tipografías -->
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&family=Poltawski+Nowy:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+<link type="text/css" rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <header>
+    <h1 id="titulo">
+      <span class="mis-xv">Mis XV</span>
+      <span class="nombre rect-nombre">Laura Valeria Adame Rivera</span>
+    </h1>
+  </header>
+
+  <main>
+    <p class="mensaje fade-element">¡Acompáñame a celebrar un día muy especial!</p>
+    <hr class="separador fade-element">
+
+    <!-- Imagen con bordes tipo C -->
+    <div class="imagen-contenedor fade-element">
+      <div class="imagen-wrapper">
+        <img src="https://i.ibb.co/gZHKK2bq/val-2.jpg" alt="Invitación Mis XV" class="imagen-linea">
+        <span class="corner corner-tl"></span>
+        <span class="corner corner-tr"></span>
+        <span class="corner corner-bl"></span>
+        <span class="corner corner-br"></span>
+      </div>
+    </div>
+
+    <hr class="separador separador-2 fade-element">
+
+    <p class="mensaje-padres fade-element">
+      Con mucho amor y orgullo, Pedro Dabiel Adame Zavala y Joana Anell Rivera Rivera te invitamos a compartir la alegría de este día tan especial para nuestra querida hija Laura Valeria. ¡Esperamos verte allí para celebrar juntos este momento único!
+    </p>
+
+    <hr class="separador separador-3 fade-element">
+
+    <div class="rectangulo rect-hora fade-element">7:30 pm</div>
+    <div class="rectangulo rect-fecha fade-element">21 de Nov del 2025</div>
+    <div class="rectangulo temporizador fade-element" id="temporizador">
+      <p id="countdown">Cargando temporizador...</p>
+    </div>
+
+    <hr class="separador separador-4 fade-element">
+
+    <div class="rectangulo rect-ubicacion fade-element">UBICACIÓN</div>
+
+    <!-- Mapa -->
+    <div class="mapa-wrapper fade-element">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5879.0109702132647!2d-100.2558494956647!3d25.738239460505376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8662eb31b40251f5%3A0x6175641c903d5339!2sGenesis%20Eventos!5e0!3m2!1ses!2smx!4v1758864515960!5m2!1ses!2smx" 
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+    <p class="direccion fade-element">
+      C. Torres de Santo Domingo 201, Torres de Santo Domingo, 66440 San Nicolás de los Garza, N.L.
+    </p>
+
+    <!-- Galería rotatoria -->
+    <hr class="separador separador-4 fade-element">
+    <div class="galeria fade-element" id="galeria">
+      <img src="https://i.ibb.co/gZHKK2bq/val-2.jpg" class="galeria-img visible">
+      <img src="https://i.ibb.co/XrB5CFJb/val1.jpg" class="galeria-img">
+      <img src="https://i.ibb.co/XZBsRcN5/val-3.jpg" class="galeria-img">
+    </div>
+
+    <hr class="separador fade-element">
+
+    
+    <!-- Confirmación de asistencia (arriba de la música) -->
+    <div class="confirmacion fade-element">
+      <h2>Confirma tu asistencia</h2>
+      <input type="text" id="nombre-invitado" placeholder="Escribe tu nombre completo">
+      <button id="confirmar-btn">Confirmar asistencia</button>
+      <p id="mensaje-confirmacion"></p>
+    </div>
+
+    <!-- Música -->
+    <hr class="separador separador-4 fade-element">
+    <div class="musica fade-element">
+      <iframe id="soundcloud-player" width="100%" height="80" scrolling="no" frameborder="0"
+        allow="autoplay"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1399252546&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&visual=true">
+      </iframe>
+      <div class="soundcloud-credit">
+        <a href="https://soundcloud.com/emmanuel-macias-891860738" title="EME 15" target="_blank">EME 15</a> · 
+        <a href="https://soundcloud.com/emmanuel-macias-891860738/a-mis-quince" title="A Mis Quince" target="_blank">A Mis Quince</a>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="https://w.soundcloud.com/player/api.js"></script>
+  <script src="script.js"></script>
+  <footer class="footer">
+  <p>AJR - correo@ejemplo.com</p>
+</footer>
+
+<script type="text/javascript" src="js/script.js"></script>
+</body>
+</html>
